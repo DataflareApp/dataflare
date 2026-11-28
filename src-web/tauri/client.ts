@@ -204,6 +204,7 @@ export const enum ProviderType {
     GitHubModels = 'GitHub Models',
     GoogleGemini = 'Google Gemini',
     Groq = 'Groq',
+    MartLLM = 'MartLLM',
     Mistral = 'Mistral',
     Ollama = 'Ollama',
     OpenAI = 'OpenAI',
@@ -221,6 +222,7 @@ export const ALL_PROVIDER_TYPES = [
     ProviderType.GitHubModels,
     ProviderType.GoogleGemini,
     ProviderType.Groq,
+    ProviderType.MartLLM,
     ProviderType.Mistral,
     ProviderType.Ollama,
     ProviderType.OpenAI,
@@ -238,6 +240,7 @@ export type ProviderConfig =
     | GitHubModelsConfig
     | GoogleGeminiConfig
     | GroqConfig
+    | MartLLMConfig
     | MistralConfig
     | OllamaConfig
     | OpenAIConfig
@@ -258,6 +261,7 @@ export type DeepSeekConfig = BaseProviderConfig & { type: ProviderType.DeepSeek 
 export type GitHubModelsConfig = BaseProviderConfig & { type: ProviderType.GitHubModels }
 export type GoogleGeminiConfig = BaseProviderConfig & { type: ProviderType.GoogleGemini }
 export type GroqConfig = BaseProviderConfig & { type: ProviderType.Groq }
+export type MartLLMConfig = BaseProviderConfig & { type: ProviderType.MartLLM }
 export type MistralConfig = BaseProviderConfig & { type: ProviderType.Mistral }
 export type OllamaConfig = BaseProviderConfig & { type: ProviderType.Ollama }
 export type OpenAIConfig = BaseProviderConfig & { type: ProviderType.OpenAI }

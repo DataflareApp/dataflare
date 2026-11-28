@@ -9,6 +9,7 @@ export const defaultBaseURL = (type: ProviderType): string => {
         [ProviderType.GitHubModels]: 'https://models.github.ai/inference',
         [ProviderType.GoogleGemini]: 'https://generativelanguage.googleapis.com/v1beta',
         [ProviderType.Groq]: 'https://api.groq.com/openai/v1',
+        [ProviderType.MartLLM]: 'https://api.martllm.com/v1',
         [ProviderType.Mistral]: 'https://api.mistral.ai/v1',
         [ProviderType.Ollama]: 'http://localhost:11434/v1',
         [ProviderType.OpenAI]: 'https://api.openai.com/v1',
@@ -61,6 +62,7 @@ export const fetchModels = async (config: ProviderConfig): Promise<ProviderModel
         case ProviderType.Ollama:
         case ProviderType.Opper:
         case ProviderType.Requesty:
+        case ProviderType.MartLLM:
         case ProviderType.OpenAICompatible: {
             const schema = z.object({
                 data: z.array(

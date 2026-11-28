@@ -111,6 +111,7 @@ const createLanguageModel = (config: ProviderConfig, modelID: string): LanguageM
         case ProviderType.DeepSeek:
         case ProviderType.GitHubModels:
         case ProviderType.Groq:
+        case ProviderType.MartLLM:
         case ProviderType.Mistral:
         case ProviderType.Ollama:
         case ProviderType.OpenAI:
