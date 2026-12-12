@@ -13,6 +13,7 @@ export const defaultBaseURL = (type: ProviderType): string => {
         [ProviderType.Ollama]: 'http://localhost:11434/v1',
         [ProviderType.OpenAI]: 'https://api.openai.com/v1',
         [ProviderType.OpenRouter]: 'https://openrouter.ai/api/v1',
+        [ProviderType.Lunomi]: 'https://api.lunomi.io/v1',
         [ProviderType.Opper]: 'https://api.opper.ai/v3/compat',
         [ProviderType.Requesty]: 'https://router.requesty.ai/v1',
         [ProviderType.VercelAIGateway]: 'https://ai-gateway.vercel.sh/v1',
@@ -59,6 +60,7 @@ export const fetchModels = async (config: ProviderConfig): Promise<ProviderModel
         case ProviderType.OpenAI:
         case ProviderType.VercelAIGateway:
         case ProviderType.Ollama:
+        case ProviderType.Lunomi:
         case ProviderType.Opper:
         case ProviderType.Requesty:
         case ProviderType.OpenAICompatible: {
@@ -74,7 +76,13 @@ export const fetchModels = async (config: ProviderConfig): Promise<ProviderModel
                 )
             })
             const headers = { Authorization: `Bearer ${config.apiKey}` }
-            return fetchJSON(`${baseURL}/models`, schema, headers).then((json) => json.data)
+            const { data } = await fetchJSON(`${baseURL}/models`, schema, headers)
+            switch (config.type) {
+                case ProviderType.Lunomi:
+                    return data.filter((model) => !/^(?:eg2|pplx)-web3-/i.test(model.id))
+                default:
+                    return data
+            }
         }
         case ProviderType.Mistral:
         case ProviderType.OpenRouter: {
