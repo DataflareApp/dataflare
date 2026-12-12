@@ -208,6 +208,7 @@ export const enum ProviderType {
     Ollama = 'Ollama',
     OpenAI = 'OpenAI',
     OpenRouter = 'OpenRouter',
+    Lunomi = 'Lunomi',
     Opper = 'Opper',
     Requesty = 'Requesty',
     VercelAIGateway = 'Vercel AI Gateway',
@@ -225,6 +226,7 @@ export const ALL_PROVIDER_TYPES = [
     ProviderType.Ollama,
     ProviderType.OpenAI,
     ProviderType.OpenRouter,
+    ProviderType.Lunomi,
     ProviderType.Opper,
     ProviderType.Requesty,
     ProviderType.VercelAIGateway,
@@ -242,6 +244,7 @@ export type ProviderConfig =
     | OllamaConfig
     | OpenAIConfig
     | OpenRouterConfig
+    | LunomiConfig
     | OpperConfig
     | RequestyConfig
     | VercelAIGatewayConfig
@@ -262,6 +265,7 @@ export type MistralConfig = BaseProviderConfig & { type: ProviderType.Mistral }
 export type OllamaConfig = BaseProviderConfig & { type: ProviderType.Ollama }
 export type OpenAIConfig = BaseProviderConfig & { type: ProviderType.OpenAI }
 export type OpenRouterConfig = BaseProviderConfig & { type: ProviderType.OpenRouter }
+export type LunomiConfig = BaseProviderConfig & { type: ProviderType.Lunomi }
 export type OpperConfig = BaseProviderConfig & { type: ProviderType.Opper }
 export type RequestyConfig = BaseProviderConfig & { type: ProviderType.Requesty }
 export type VercelAIGatewayConfig = BaseProviderConfig & { type: ProviderType.VercelAIGateway }
