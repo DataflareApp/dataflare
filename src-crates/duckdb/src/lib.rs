@@ -11,19 +11,19 @@ use std::ffi::c_void;
 // Do not update manually
 // Use `bun ./src-dylib/driver-update.mjs` update the sha256 values.
 
-const DUCKDB_DRIVER_VERSION: &str = "20261031";
+const DUCKDB_DRIVER_VERSION: &str = "20261224";
 #[cfg(all(target_os = "macos", target_arch = "aarch64"))]
-const DUCKDB_SHA256: &str = "0b1b044d0be2c766fcf554951da6eb6f771e978c51d2bcdff1ad3c92ce8317e8";
+const DUCKDB_SHA256: &str = "324ad7c3c5ca942f466a98335d09781bfb4b2decd15e7896815e00575a61b195";
 #[cfg(all(target_os = "macos", target_arch = "x86_64"))]
-const DUCKDB_SHA256: &str = "6825eddd6e70bf188d0d806e04e7077e25f42d683ef2d6a09ab6466d8c321218";
+const DUCKDB_SHA256: &str = "b15e6fc0293ed84962421f81d5ed4a89340a53285757903376ca7dcfa29ff7ed";
 #[cfg(all(target_os = "linux", target_arch = "aarch64", target_env = "gnu"))]
-const DUCKDB_SHA256: &str = "570dcb3aaeb72f463a66521db108fd668cb8da382c67f5b0bfd8c8a3e37dfaae";
+const DUCKDB_SHA256: &str = "061dcac4b76033018e05e3d88b58501291b291879e85e194ac6596166bdd07b8";
 #[cfg(all(target_os = "linux", target_arch = "x86_64", target_env = "gnu"))]
-const DUCKDB_SHA256: &str = "a7c7b02e94b596429d86ae8bc74f912412c64e58752a0b5b311cf33780e767ef";
+const DUCKDB_SHA256: &str = "0818d003949fdcbc3f2e99f3afaa50cd19c785fd06019aa17ec5044684fcc2b9";
 #[cfg(all(target_os = "windows", target_arch = "aarch64", target_env = "msvc"))]
-const DUCKDB_SHA256: &str = "c0dc792631abf1d4b6c7f41c2746b784352c47a01b9adfd9c974457266a72798";
+const DUCKDB_SHA256: &str = "2021801a737e2d35060766f0cb7500c6f9820857a64b698378f48365bc1432f4";
 #[cfg(all(target_os = "windows", target_arch = "x86_64", target_env = "msvc"))]
-const DUCKDB_SHA256: &str = "5c1b2ebbce266a8a6802df59485886de8b5e9e17c2e4eb25e6da92e700878e73";
+const DUCKDB_SHA256: &str = "c07a499c9cd7f15b9c0031ff841ee59a23baf5ae4fed43f57df65ded12f0178d";
 
 #[derive(Debug)]
 pub struct Connection {
@@ -169,12 +169,31 @@ mod tests {
     }
 
     #[tokio::test]
-    async fn test_extension() {
+    async fn test_json_extension() {
         let conn = Connection::connect("", false).await.unwrap();
         let query = conn
             .query("SELECT * FROM 'https://duckdb.org/data/records.json'")
             .unwrap();
         assert_eq!(query.columns.len(), 2);
         assert_eq!(query.rows.len(), 3);
+    }
+
+    #[tokio::test]
+    async fn test_icu_extension() {
+        let conn = Connection::connect("", false).await.unwrap();
+        let query = conn
+            .query(
+                "SELECT ('2026-12-24 00:00:00+00'::TIMESTAMPTZ AT TIME ZONE 'Asia/Singapore')::VARCHAR",
+            )
+            .unwrap();
+        assert_eq!(
+            query.rows[0][0],
+            Value::String("2026-12-24 08:00:00".into())
+        );
+
+        let ext = conn
+            .query("SELECT loaded FROM duckdb_extensions() WHERE extension_name = 'icu'")
+            .unwrap();
+        assert_eq!(ext.rows[0][0], Value::Bool(true));
     }
 }
