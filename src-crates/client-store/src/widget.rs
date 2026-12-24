@@ -1,4 +1,4 @@
-use rusqlite::types::{ToSql, ToSqlOutput, Value};
+use rusqlite::types::{Assign, ToSql};
 use serde::{Deserialize, Serialize};
 
 #[derive(Debug, Serialize, Deserialize)]
@@ -136,13 +136,13 @@ pub enum LineType {
 }
 
 impl ToSql for WidgetConfig {
-    fn to_sql(&self) -> rusqlite::Result<ToSqlOutput<'_>> {
+    fn to_sql(&self, a: Assign) -> rusqlite::Result<()> {
         #[cfg(debug_assertions)]
         let config = serde_json::to_string_pretty(self).unwrap_or_default();
         #[cfg(not(debug_assertions))]
         let config = serde_json::to_string(self).unwrap_or_default();
 
-        Ok(ToSqlOutput::Owned(Value::Text(config)))
+        config.into_sql(a)
     }
 }
 

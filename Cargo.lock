@@ -1116,7 +1116,7 @@ dependencies = [
  "reqwest 0.0.0",
  "serde",
  "serde_json",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "tokio",
  "url",
 ]
@@ -1163,7 +1163,7 @@ dependencies = [
  "google-cloud-bigquery",
  "google-cloud-gax",
  "query",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "tokio",
 ]
 
@@ -1500,7 +1500,7 @@ dependencies = [
  "semver",
  "serde",
  "serde_json",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
 ]
 
 [[package]]
@@ -1728,7 +1728,7 @@ dependencies = [
  "dir",
  "query",
  "secret-resolve",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "tokio",
 ]
 
@@ -1742,7 +1742,7 @@ dependencies = [
  "reqwest 0.0.0",
  "serde",
  "serde_json",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "tokio",
  "url",
  "uuid",
@@ -1754,7 +1754,7 @@ version = "0.0.0"
 source = "git+https://github.com/DataflareApp/echolite.git?tag=v0.2.5#d61c293dcee621f318862cf68f789b46fdf30bfc"
 dependencies = [
  "protocol",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "tokio",
 ]
 
@@ -1770,7 +1770,7 @@ dependencies = [
  "serde",
  "serde_json",
  "serde_rusqlite",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "tokio",
  "uuid",
 ]
@@ -1792,7 +1792,7 @@ dependencies = [
  "reqwest 0.0.0",
  "serde",
  "serde_json",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "tokio",
  "url",
 ]
@@ -2450,7 +2450,7 @@ dependencies = [
  "serde",
  "serde_json",
  "sqlcipher",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "tiberius",
  "tokio",
  "tokio-util",
@@ -2472,7 +2472,7 @@ dependencies = [
  "reqwest 0.0.0",
  "serde",
  "serde_json",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "tokio",
  "url",
 ]
@@ -2484,7 +2484,7 @@ dependencies = [
  "endpoint",
  "proxy",
  "reqwest 0.0.0",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "thrift",
  "tokio",
 ]
@@ -2525,7 +2525,7 @@ dependencies = [
  "tauri-plugin-process",
  "tauri-plugin-single-instance",
  "tauri-plugin-updater",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "tokio",
  "url",
  "uuid",
@@ -2889,7 +2889,7 @@ dependencies = [
  "libloading 0.8.6",
  "reqwest 0.0.0",
  "sha2 0.10.9",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "tokio",
 ]
 
@@ -4060,15 +4060,6 @@ dependencies = [
 
 [[package]]
 name = "hashbrown"
-version = "0.16.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "841d1cc9bed7f9236f321df977030373f4a4163ae1a7dbfe1a51a2c1a51d9100"
-dependencies = [
- "foldhash 0.2.0",
-]
-
-[[package]]
-name = "hashbrown"
 version = "0.17.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "4f467dd6dccf739c208452f8014c75c18bb8301b050ad1cfb27153803edb0f51"
@@ -4959,7 +4950,7 @@ dependencies = [
  "serde",
  "serde_json",
  "shell",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "tokio",
  "url",
 ]
@@ -5148,12 +5139,13 @@ dependencies = [
 
 [[package]]
 name = "libsqlite3-sys"
-version = "0.38.2"
+version = "0.41.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f1d20bef17f513b9b3004532233187769cd072d790971f4e4da0e346eb6401e8"
+checksum = "7afda52a0fe64b054cb7027592478e1121f85e3a81cb767e9920eeb4578572aa"
 dependencies = [
  "cc",
  "pkg-config",
+ "sqlite-wasm-rs",
  "vcpkg",
 ]
 
@@ -5408,7 +5400,7 @@ dependencies = [
  "once_cell",
  "png 0.18.1",
  "serde",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "windows-sys 0.61.2",
 ]
 
@@ -5422,7 +5414,7 @@ dependencies = [
  "mysql_async",
  "query",
  "serde_json",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "tokio",
 ]
 
@@ -5447,7 +5439,7 @@ dependencies = [
  "serde",
  "serde_json",
  "socket2 0.5.9",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "tokio",
  "tokio-native-tls",
  "tokio-util",
@@ -5477,7 +5469,7 @@ dependencies = [
  "serde_json",
  "sha1 0.10.6",
  "sha2 0.10.9",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "uuid",
 ]
 
@@ -6045,7 +6037,7 @@ dependencies = [
  "objc2-osa-kit",
  "serde",
  "serde_json",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
 ]
 
 [[package]]
@@ -6326,7 +6318,7 @@ dependencies = [
  "sha2 0.10.9",
  "stringprep",
  "strum",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "tokio",
  "tokio-native-tls",
 ]
@@ -6730,7 +6722,7 @@ dependencies = [
  "reqwest 0.0.0",
  "serde",
  "serde_json",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "tokio",
  "url",
 ]
@@ -6899,7 +6891,7 @@ source = "git+https://github.com/DataflareApp/echolite.git?tag=v0.2.5#d61c293dce
 dependencies = [
  "argon2 0.5.3",
  "rand 0.10.1",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "tokio",
  "zeroize",
 ]
@@ -6913,7 +6905,7 @@ dependencies = [
  "russh",
  "secret-resolve",
  "serde",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "tokio",
 ]
 
@@ -7003,7 +6995,7 @@ dependencies = [
  "rustc-hash 2.1.2",
  "rustls 0.23.35",
  "socket2 0.6.0",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "tokio",
  "tracing",
  "web-time",
@@ -7024,7 +7016,7 @@ dependencies = [
  "rustls 0.23.35",
  "rustls-pki-types",
  "slab",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "tinyvec",
  "tracing",
  "web-time",
@@ -7300,7 +7292,7 @@ checksum = "dd6f9d3d47bdd2ad6945c5015a226ec6155d0bcdfd8f7cd29f86b71f8de99d2b"
 dependencies = [
  "getrandom 0.2.16",
  "libredox",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
 ]
 
 [[package]]
@@ -7605,7 +7597,7 @@ dependencies = [
  "reqwest 0.0.0",
  "serde",
  "serde_json",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "tokio",
  "url",
 ]
@@ -7631,19 +7623,18 @@ dependencies = [
 
 [[package]]
 name = "rsqlite-vfs"
-version = "0.1.0"
+version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a8a1f2315036ef6b1fbacd1972e8ee7688030b0a2121edfc2a6550febd41574d"
+checksum = "353b74f9810d5b085b6c42c9d86a5f0fdb795553235cdd48753b32e3809d18a7"
 dependencies = [
- "hashbrown 0.16.1",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
 ]
 
 [[package]]
 name = "rusqlite"
-version = "0.40.2"
+version = "0.44.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "23f2a97da3e3873c73cb2a2e71b35c40ff95e0b1eefa8d72d8499a6928c3b5b3"
+checksum = "18c59678a9392184cbb205d0b162dd5a96950101ed44679c7afbe676dd6e2cb9"
 dependencies = [
  "bitflags 2.11.1",
  "fallible-iterator",
@@ -7651,7 +7642,6 @@ dependencies = [
  "hashlink",
  "libsqlite3-sys",
  "smallvec",
- "sqlite-wasm-rs",
 ]
 
 [[package]]
@@ -7719,7 +7709,7 @@ dependencies = [
  "ssh-encoding",
  "ssh-key",
  "subtle",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "tokio",
  "typenum",
  "universal-hash",
@@ -8095,7 +8085,7 @@ version = "0.0.0"
 dependencies = [
  "dotenvy",
  "secret-resolve-derive",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "tokio",
 ]
 
@@ -8286,9 +8276,9 @@ dependencies = [
 
 [[package]]
 name = "serde_rusqlite"
-version = "0.43.0"
+version = "0.46.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "44f51ff08953caf83bbd0d9be7ee58d41f1d1adc19a2e84c43f83ca50258571e"
+checksum = "35fe381472ba073f83b6aa63d8ea09378876c0045b2d4de2fdb33345ebb87a7c"
 dependencies = [
  "rusqlite",
  "serde_core",
@@ -8556,7 +8546,7 @@ checksum = "297f631f50729c8c99b84667867963997ec0b50f32b2a7dbcab828ef0541e8bb"
 dependencies = [
  "num-bigint",
  "num-traits",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "time",
 ]
 
@@ -8701,14 +8691,12 @@ dependencies = [
 
 [[package]]
 name = "sqlite-wasm-rs"
-version = "0.5.2"
+version = "0.7.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2f4206ed3a67690b9c29b77d728f6acc3ce78f16bf846d83c94f76400320181b"
+checksum = "96a699020b511fe064f00451f05c8730f19da4d06a1c979e601737569e8ab468"
 dependencies = [
  "cc",
- "js-sys",
  "rsqlite-vfs",
- "wasm-bindgen",
 ]
 
 [[package]]
@@ -8942,6 +8930,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "syn"
+version = "3.0.10"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "4ae9ccbea3a7b0b09443036490c8f34a8b1b760fd345e5c0dae0aac718faea79"
+dependencies = [
+ "proc-macro2",
+ "quote",
+ "unicode-ident",
+]
+
+[[package]]
 name = "sync_wrapper"
 version = "1.0.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -9110,7 +9109,7 @@ dependencies = [
  "tauri-runtime",
  "tauri-runtime-wry",
  "tauri-utils",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "tokio",
  "tray-icon",
  "url",
@@ -9161,7 +9160,7 @@ dependencies = [
  "sha2 0.10.9",
  "syn 2.0.117",
  "tauri-utils",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "time",
  "url",
  "uuid",
@@ -9211,7 +9210,7 @@ dependencies = [
  "serde_json",
  "tauri",
  "tauri-plugin",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
 ]
 
 [[package]]
@@ -9228,7 +9227,7 @@ dependencies = [
  "tauri",
  "tauri-plugin",
  "tauri-plugin-fs",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "url",
 ]
 
@@ -9251,7 +9250,7 @@ dependencies = [
  "tauri",
  "tauri-plugin",
  "tauri-utils",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "toml 1.1.2+spec-1.1.0",
  "url",
 ]
@@ -9274,7 +9273,7 @@ dependencies = [
  "tauri",
  "tauri-plugin",
  "tauri-plugin-fs",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "tokio",
  "url",
  "urlpattern",
@@ -9296,7 +9295,7 @@ dependencies = [
  "serde_json",
  "tauri",
  "tauri-plugin",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "url",
  "windows 0.61.1",
  "zbus",
@@ -9321,7 +9320,7 @@ dependencies = [
  "serde",
  "serde_json",
  "tauri",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "tracing",
  "windows-sys 0.60.2",
  "zbus",
@@ -9352,7 +9351,7 @@ dependencies = [
  "tauri",
  "tauri-plugin",
  "tempfile",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "time",
  "tokio",
  "url",
@@ -9378,7 +9377,7 @@ dependencies = [
  "serde",
  "serde_json",
  "tauri-utils",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "url",
  "webkit2gtk",
  "webview2-com",
@@ -9443,7 +9442,7 @@ dependencies = [
  "serde_json",
  "serde_with",
  "swift-rs",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "toml 1.1.2+spec-1.1.0",
  "url",
  "urlpattern",
@@ -9525,11 +9524,11 @@ dependencies = [
 
 [[package]]
 name = "thiserror"
-version = "2.0.18"
+version = "2.0.24"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4288b5bcbc7920c07a1149a35cf9590a2aa808e0bc1eafaade0b80947865fbc4"
+checksum = "c21300cb2a837045128c2d4c73955e9e85128ad08d789c1b41c24ee1b116d8d6"
 dependencies = [
- "thiserror-impl 2.0.18",
+ "thiserror-impl 2.0.24",
 ]
 
 [[package]]
@@ -9545,13 +9544,13 @@ dependencies = [
 
 [[package]]
 name = "thiserror-impl"
-version = "2.0.18"
+version = "2.0.24"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ebc4ee7f67670e9b64d05fa4253e753e016c6c95ff35b89b7941d6b856dec1d5"
+checksum = "a34eeede7ab47a68da2c8682932c532f95f05d48040854615b1abea0beb3f2a1"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 2.0.117",
+ "syn 3.0.10",
 ]
 
 [[package]]
@@ -10047,7 +10046,7 @@ dependencies = [
  "once_cell",
  "png 0.18.1",
  "serde",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "windows-sys 0.61.2",
 ]
 
@@ -10075,7 +10074,7 @@ dependencies = [
  "reqwest 0.0.0",
  "serde",
  "serde_json",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "tokio",
  "url",
 ]
@@ -10103,7 +10102,7 @@ dependencies = [
  "query",
  "reqwest 0.0.0",
  "serde",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "tokio",
  "url",
 ]
@@ -10757,7 +10756,7 @@ version = "0.38.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "381336cfffd772377d291702245447a5251a2ffa5bad679c99e61bc48bacbf9c"
 dependencies = [
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "windows 0.61.1",
  "windows-core 0.61.0",
 ]
@@ -11586,7 +11585,7 @@ dependencies = [
  "os_pipe",
  "rustix 0.38.44",
  "tempfile",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "tree_magic_mini",
  "wayland-backend",
  "wayland-client",
@@ -11613,7 +11612,7 @@ dependencies = [
  "reqwest 0.0.0",
  "serde",
  "serde_json",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "tokio",
  "url",
 ]
@@ -11663,7 +11662,7 @@ dependencies = [
  "sha2 0.10.9",
  "soup3",
  "tao-macros",
- "thiserror 2.0.18",
+ "thiserror 2.0.24",
  "url",
  "webkit2gtk",
  "webkit2gtk-sys",
