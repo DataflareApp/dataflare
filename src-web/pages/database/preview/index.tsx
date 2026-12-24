@@ -1,32 +1,32 @@
 import { IconTableOptions } from '@tabler/icons-react'
-import { useMemo, useState, memo, useCallback, useEffect } from 'react'
+import { memo, useCallback, useEffect, useMemo, useState } from 'react'
 import { useScrollUtils } from '../../../hooks/use-scroll'
 import { useShortcutMeta } from '../../../hooks/use-shortcut'
 import { useTranslation } from '../../../i18n'
 import { Value } from '../../../tauri'
-import { Button, RefreshButton, showMessageBox, Direction, Persistent, Pin, SplitView } from '../../../ui'
+import { Button, Direction, Persistent, Pin, RefreshButton, showMessageBox, SplitView } from '../../../ui'
 import { isMacOS } from '../../../utils/os'
-import { EditValue, ForeignKey, InsertRowData, TableType, db } from '../db/db'
+import { db, EditValue, ForeignKey, InsertRowData, TableType } from '../db/db'
 import { useReadonly } from '../hooks/use-db'
-import { TabType, Entry, TabData, useTabsStore } from '../hooks/use-store'
+import { Entry, TabData, TabType, useTabsStore } from '../hooks/use-store'
 import { Table } from '../table'
 import { TableFooter } from '../table/footer'
 import { commitChangesTable, valueToEditValue } from '../table/utils'
 import { ColumnsFilter } from './columns'
 import { Commit } from './commit'
 import { DataGeneration } from './data-generation'
-import { EditRowButton, EditData, EditType, EditRow } from './edit-row'
-import { useTableRowsCount, useTableRows, useTableColumns, usePreviewListener, useForeignKeys } from './hooks'
+import { EditData, EditRow, EditRowButton, EditType } from './edit-row'
+import { useForeignKeys, usePreviewListener, useTableColumns, useTableRows, useTableRowsCount } from './hooks'
 import { Pagination } from './pagination'
 import { Preview } from './preview'
 import { ColumnsSort, Sort } from './sort'
 import {
+    LimitStorage,
+    mergeSelectedSet,
     PreviewEventData,
     PreviewEventType,
     previewListener,
-    LimitStorage,
-    whereItems,
-    mergeSelectedSet
+    whereItems
 } from './utils'
 import { Where } from './where'
 

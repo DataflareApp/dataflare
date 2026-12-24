@@ -1,26 +1,26 @@
 import { IconPlus } from '@tabler/icons-react'
 import {
-    ReactFlow,
-    Background,
     applyNodeChanges,
-    NodeChange,
+    Background,
     MiniMap,
-    useReactFlow,
+    NodeChange,
+    ReactFlow,
     ReactFlowProvider,
+    useReactFlow,
     Viewport
 } from '@xyflow/react'
 import '@xyflow/react/dist/base.css'
 import { memo, useCallback, useMemo, useState } from 'react'
-import { useTranslation, t } from '../../../i18n'
+import { t, useTranslation } from '../../../i18n'
 import {
+    Autocomplete,
     Button,
     DropdownMenu,
     DropdownMenuItem,
-    Autocomplete,
-    Popup,
     ErrorMessage,
     Loading,
-    Message
+    Message,
+    Popup
 } from '../../../ui'
 import { MAX_ZOOM, MIN_ZOOM, ZoomSlider } from '../schema-manager/zoom'
 import {

@@ -2,7 +2,7 @@ import { t } from '../../../i18n'
 import { MsSqlAuthType, MsSqlConfig, SqlServerAuthConfig } from '../../../tauri'
 import { Select } from '../../../ui'
 import { ConnectionEditorOptions } from '../connections'
-import { InitialSQL, Addr, Item, Readonly, Row } from '../from'
+import { Addr, InitialSQL, Item, Readonly, Row } from '../from'
 import { useOptions } from '../hooks'
 import { ConnectionTab } from '../tabs'
 

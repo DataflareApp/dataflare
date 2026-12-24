@@ -1,9 +1,9 @@
-import { save, open, OpenDialogOptions, SaveDialogOptions } from '@tauri-apps/plugin-dialog'
+import { open, OpenDialogOptions, save, SaveDialogOptions } from '@tauri-apps/plugin-dialog'
 import {
-    writeTextFile,
-    writeFile as writeBinaryFile,
     readFile as readBinaryFile,
-    readTextFile
+    readTextFile,
+    writeFile as writeBinaryFile,
+    writeTextFile
 } from '@tauri-apps/plugin-fs'
 import { revealItemInDir } from '@tauri-apps/plugin-opener'
 import { t } from '../i18n'

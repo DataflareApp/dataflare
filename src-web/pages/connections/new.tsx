@@ -1,7 +1,7 @@
 import { IconLink } from '@tabler/icons-react'
-import { lazy, useState, Suspense } from 'react'
+import { lazy, Suspense, useState } from 'react'
 import { useTranslation } from '../../i18n'
-import { Connection, ALL_DATABASE_TYPE, DatabaseType } from '../../tauri'
+import { ALL_DATABASE_TYPE, Connection, DatabaseType } from '../../tauri'
 import {
     Button,
     ConnectionIcon,

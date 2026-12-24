@@ -1,5 +1,5 @@
 import { Edge, Node } from '@xyflow/react'
-import Elk, { ElkNode, ElkExtendedEdge } from 'elkjs/lib/elk-api'
+import Elk, { ElkExtendedEdge, ElkNode } from 'elkjs/lib/elk-api'
 
 export const addLayoutedPosition = async (nodes: Node[], edges: Edge[]) => {
     if (nodes.length === 0) {

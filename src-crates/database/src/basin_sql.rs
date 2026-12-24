@@ -1,5 +1,5 @@
-use basin_sql::{Connection, Error};
 use crate::{BasinSqlConfig, ChunkInsert, ConnectionInfo, Database, Result, Value};
+use basin_sql::{Connection, Error};
 use query::Query;
 
 #[derive(Debug, Clone)]

@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import useSWRMutation from 'swr/mutation'
 import { useTranslation } from '../../../i18n'
-import { Button, ViewSqlButton, TextInput, showMessageBox, Popover, Popup, popoverSize } from '../../../ui'
+import { Button, Popover, popoverSize, Popup, showMessageBox, TextInput, ViewSqlButton } from '../../../ui'
 import { BooleanSelect } from '../../connections/from'
 import { db } from '../db/db'
 import { Entry } from '../hooks/use-store'

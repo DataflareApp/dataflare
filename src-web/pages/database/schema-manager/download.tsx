@@ -4,7 +4,7 @@ import { useMemo, useState } from 'react'
 import useSWRMutation from 'swr/mutation'
 import { useSuccess } from '../../../hooks/use-success'
 import { t } from '../../../i18n'
-import { Button, SelectButton, Popover } from '../../../ui'
+import { Button, Popover, SelectButton } from '../../../ui'
 import { useConnection } from '../hooks/use-store'
 import { calcImageSize, Color, copySchemaImage, downloadSchemaImage } from './draw'
 

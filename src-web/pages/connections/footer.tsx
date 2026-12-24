@@ -4,7 +4,7 @@ import useSWRMutation from 'swr/mutation'
 import { useAlertMessage } from '../../hooks/use-alert'
 import { useSuccess } from '../../hooks/use-success'
 import { t } from '../../i18n'
-import { ClientData, Connection, newDatabaseWindow, Database } from '../../tauri'
+import { ClientData, Connection, Database, newDatabaseWindow } from '../../tauri'
 import { Button } from '../../ui'
 import { useCheckCreateConnection, useConnections } from './hooks'
 

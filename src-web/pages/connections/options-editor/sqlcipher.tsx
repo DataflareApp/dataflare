@@ -1,7 +1,7 @@
 import { t } from '../../../i18n'
 import { SqlCipherConfig } from '../../../tauri'
 import { ConnectionEditorOptions } from '../connections'
-import { InitialSQL, DatabasePathSelect, Item, Readonly } from '../from'
+import { DatabasePathSelect, InitialSQL, Item, Readonly } from '../from'
 import { useOptions } from '../hooks'
 import { ConnectionTab } from '../tabs'
 

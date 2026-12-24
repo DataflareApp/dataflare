@@ -1,16 +1,16 @@
-import { lazy, useMemo, useState, Suspense } from 'react'
+import { lazy, Suspense, useMemo, useState } from 'react'
 import { useFuzzySearch } from '../../../hooks/use-fuzzy-search'
 import { useSearch } from '../../../hooks/use-search'
 import { useTranslation } from '../../../i18n'
-import { writeClipboardText, showContextMenu } from '../../../tauri'
+import { showContextMenu, writeClipboardText } from '../../../tauri'
 import {
     ListItem,
-    showMessageBox,
-    showRenameDialog,
     Loading,
     Message,
-    VirtualList,
-    SearchInput
+    SearchInput,
+    showMessageBox,
+    showRenameDialog,
+    VirtualList
 } from '../../../ui'
 import { db, Table, TableType } from '../db/db'
 import { useReadonly, useSchemaOptions } from '../hooks/use-db'

@@ -1,6 +1,6 @@
-import { IconSunHigh, IconDeviceDesktop, IconMoonStars } from '@tabler/icons-react'
+import { IconDeviceDesktop, IconMoonStars, IconSunHigh } from '@tabler/icons-react'
 import { useEffect, useState } from 'react'
-import { getTheme, Theme, setTheme } from '../../../tauri'
+import { getTheme, setTheme, Theme } from '../../../tauri'
 import { SelectButton } from '../../../ui'
 
 const options: { value: Theme; icon: JSX.Element }[] = [

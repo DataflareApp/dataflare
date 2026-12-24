@@ -2,15 +2,15 @@ import { IconHelp, IconMinus } from '@tabler/icons-react'
 import { Fragment } from 'react'
 import { useTranslation } from '../../../i18n'
 import {
+    Button,
     HoverCardTooltip,
     IconButton,
     Loading,
-    SelectProps,
     ScrollView,
     Select,
-    Titlebar,
-    Button,
-    TextInput
+    SelectProps,
+    TextInput,
+    Titlebar
 } from '../../../ui'
 import { TransformRule } from '../../database/hooks/use-column-transform'
 import { useRules } from './hooks'

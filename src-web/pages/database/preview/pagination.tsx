@@ -6,7 +6,7 @@ import {
 } from '@tabler/icons-react'
 import { useState } from 'react'
 import { useTranslation } from '../../../i18n'
-import { Button, IconButton, TextInput, Popover, Select } from '../../../ui'
+import { Button, IconButton, Popover, Select, TextInput } from '../../../ui'
 import { keyboardTitleChars, KeyModifier } from '../../../utils/keyboard-char'
 import { parseIntNumber } from '../../../utils/number'
 

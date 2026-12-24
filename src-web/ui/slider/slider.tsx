@@ -1,4 +1,4 @@
-import { Root, Track, Range, Thumb } from '@radix-ui/react-slider'
+import { Range, Root, Thumb, Track } from '@radix-ui/react-slider'
 import clsx from 'clsx'
 import type { SliderProps } from './index'
 

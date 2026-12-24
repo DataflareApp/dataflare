@@ -1,6 +1,6 @@
 import { useTranslation } from '../../../i18n'
 import { ScrollView } from '../../../ui'
-import { KeyModifier, keyborardKey } from '../../../utils/keyboard-char'
+import { keyborardKey, KeyModifier } from '../../../utils/keyboard-char'
 import { SettingsGroup, SettingsItem } from '../item'
 
 export const KeyboardShortcutsSettings = () => {

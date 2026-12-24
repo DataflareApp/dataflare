@@ -5,7 +5,7 @@ import { useAlertMessage } from '../../../hooks/use-alert'
 import { useEffectEvent } from '../../../hooks/use-effect-event'
 import { useTranslation } from '../../../i18n'
 import { ClientData, HistoryQueryItem } from '../../../tauri'
-import { Button, IconButton, HoverCard, Popover, ScrollView, Message, hoverCardSize } from '../../../ui'
+import { Button, HoverCard, hoverCardSize, IconButton, Message, Popover, ScrollView } from '../../../ui'
 import { formatTimestamp } from '../../../utils/format'
 import { SqlPreview } from '../sql-preview'
 

@@ -2,7 +2,7 @@ import useSWR from 'swr'
 import useSWRMutation from 'swr/mutation'
 import { useTranslation } from '../../../i18n'
 import { showMessageBox } from '../../../ui'
-import { SetupExtension, db } from '../db/db'
+import { db, SetupExtension } from '../db/db'
 import { useConnectID } from '../hooks/use-store'
 
 export const useExtensions = () => {

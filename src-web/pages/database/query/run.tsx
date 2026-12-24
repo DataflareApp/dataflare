@@ -1,7 +1,7 @@
 import { IconPlayerPlayFilled, IconPlayerStopFilled } from '@tabler/icons-react'
 import { useTranslation } from '../../../i18n'
 import { Button, DropdownMenu, DropdownMenuItem } from '../../../ui'
-import { KeyModifier, keyboardTitleChars } from '../../../utils/keyboard-char'
+import { keyboardTitleChars, KeyModifier } from '../../../utils/keyboard-char'
 import { GetSqlType } from '../sql-editor'
 
 interface Props {

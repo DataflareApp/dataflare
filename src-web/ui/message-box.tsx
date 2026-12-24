@@ -1,4 +1,4 @@
-import { Root, Content, Title, Overlay, Description, Portal } from '@radix-ui/react-dialog'
+import { Content, Description, Overlay, Portal, Root, Title } from '@radix-ui/react-dialog'
 import { IconAlertTriangle, IconCircleCheck, IconExclamationCircle, IconTrash } from '@tabler/icons-react'
 import clsx from 'clsx'
 import { useState } from 'react'

@@ -1,8 +1,17 @@
 import { useCallback } from 'react'
 import useSWRImmutable from 'swr/immutable'
 import { create } from 'zustand'
-import { ClientData, Connection, DatabaseConfig, DEMO_CONNECTION_ID, showActivateWindow } from '../../tauri'
-import { getLicenseActivated, LICENSE_ACTIVATE_SUCCESS, setLicenseActivated, listen } from '../../tauri'
+import {
+    ClientData,
+    Connection,
+    DatabaseConfig,
+    DEMO_CONNECTION_ID,
+    getLicenseActivated,
+    LICENSE_ACTIVATE_SUCCESS,
+    listen,
+    setLicenseActivated,
+    showActivateWindow
+} from '../../tauri'
 import { LicenseApi, LicenseStorage } from '../../utils/license'
 
 export const useConnections = () => {

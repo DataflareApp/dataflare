@@ -4,9 +4,9 @@ import {
     InsertValue,
     InsertValueType,
     IpType,
-    RandomText,
+    RandomFloat,
     RandomInteger,
-    RandomFloat
+    RandomText
 } from '../../../../tauri'
 
 export type TempInsertColumn = {

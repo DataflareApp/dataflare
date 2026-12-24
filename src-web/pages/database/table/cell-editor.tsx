@@ -3,10 +3,10 @@ import { ChangeEvent, useState } from 'react'
 import { useElementStoreSize } from '../../../hooks/use-size'
 import { useTranslation } from '../../../i18n'
 import { Value } from '../../../tauri'
-import { Button, IconButton, Textarea, IconCopyButton } from '../../../ui'
+import { Button, IconButton, IconCopyButton, Textarea } from '../../../ui'
 import { writeFileToSelectPath } from '../../../utils/fs'
 import { DEFAULT, EditValue } from '../db/db'
-import { CellActionMenu, RawSqlButton, cellDisplayValue, cellPlaceholderValue } from '../preview/cell-input'
+import { CellActionMenu, cellDisplayValue, cellPlaceholderValue, RawSqlButton } from '../preview/cell-input'
 import { displayDatabaseValue } from './utils'
 
 interface CellEditorProps {

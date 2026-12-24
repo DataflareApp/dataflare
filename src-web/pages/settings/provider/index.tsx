@@ -1,7 +1,7 @@
 import { useMemo, useRef, useState } from 'react'
 import useSWRImmutable from 'swr/immutable'
 import { t } from '../../../i18n'
-import { ClientData, Provider, ProviderType, emit, REFRESH_AI_MODELS } from '../../../tauri'
+import { ClientData, emit, Provider, ProviderType, REFRESH_AI_MODELS } from '../../../tauri'
 import { Direction, Persistent, Pin, showMessageBox, SplitView, Titlebar } from '../../../ui'
 import { Welcome } from '../../database/layout/welcome'
 import { ProviderList } from './list'

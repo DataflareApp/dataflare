@@ -4,7 +4,7 @@ import { flushSync } from 'react-dom'
 import { useFuzzySearch } from '../../../hooks/use-fuzzy-search'
 import { useShortcutMeta } from '../../../hooks/use-shortcut'
 import { useTranslation } from '../../../i18n'
-import { Button, IconButton, BasicInput } from '../../../ui'
+import { BasicInput, Button, IconButton } from '../../../ui'
 import { Column } from '../db/db-types'
 import WHERE_KEYWORDS from '../db/static/where-keywords'
 

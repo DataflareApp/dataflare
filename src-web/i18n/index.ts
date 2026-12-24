@@ -1,7 +1,6 @@
 import { create } from 'zustand'
-import { REFRESH_TRANSLATION, listen, emit } from '../tauri'
-import { translationFn, translationText } from './translation'
-import { Language } from './translation'
+import { emit, listen, REFRESH_TRANSLATION } from '../tauri'
+import { Language, translationFn, translationText } from './translation'
 
 export const LANGUAGE_OPTIONS = [
     {

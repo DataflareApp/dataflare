@@ -18,14 +18,14 @@ import React, { ReactNode } from 'react'
 import { tf, useTranslation } from '../../../i18n'
 import { QueryData, writeClipboardText } from '../../../tauri'
 import {
-    IconButton,
-    Popover,
-    popoverSize,
-    ScrollView,
     Button,
     DropdownMenu,
     DropdownMenuItem,
-    DropdownMenuLabel
+    DropdownMenuLabel,
+    IconButton,
+    Popover,
+    popoverSize,
+    ScrollView
 } from '../../../ui'
 import { filenameDateTime } from '../../../utils/datetime'
 import { keyboardTitleChars, KeyModifier } from '../../../utils/keyboard-char'

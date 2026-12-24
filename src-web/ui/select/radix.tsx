@@ -1,15 +1,15 @@
 import {
-    Root,
-    Trigger,
-    Value,
-    Portal,
     Content,
+    Item,
+    ItemIndicator,
+    ItemText,
+    Portal,
+    Root,
     ScrollDownButton,
     ScrollUpButton,
-    Viewport,
-    Item,
-    ItemText,
-    ItemIndicator
+    Trigger,
+    Value,
+    Viewport
 } from '@radix-ui/react-select'
 import { IconCheck, IconChevronDown, IconChevronUp, IconSelector } from '@tabler/icons-react'
 import { clsx } from 'clsx'

@@ -1,4 +1,4 @@
-import { Root, Trigger, Portal, Content, HoverCardContentProps } from '@radix-ui/react-hover-card'
+import { Content, HoverCardContentProps, Portal, Root, Trigger } from '@radix-ui/react-hover-card'
 import React, { ReactNode } from 'react'
 
 export const hoverCardSize: React.CSSProperties = {

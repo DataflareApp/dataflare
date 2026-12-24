@@ -1,21 +1,21 @@
 import { IconChartAreaLine, IconChartPie, IconDots, IconProgress, IconTrendingUp } from '@tabler/icons-react'
-import { NodeResizeControl, NodeProps } from '@xyflow/react'
+import { NodeProps, NodeResizeControl } from '@xyflow/react'
 import { memo } from 'react'
 import { useTranslation } from '../../../i18n'
 import { MetricConfig, ProgressConfig, ProgressShape, Query, WidgetConfig, WidgetType } from '../../../tauri'
 import {
-    IconButton,
-    IconRefresh,
     ComposedChart,
-    PieChart,
     DropdownMenu,
     DropdownMenuItem,
     DropdownMenuSeparator,
-    showMessageBox,
-    showRenameDialog,
     ErrorMessage,
+    IconButton,
+    IconRefresh,
     Loading,
-    Message
+    Message,
+    PieChart,
+    showMessageBox,
+    showRenameDialog
 } from '../../../ui'
 import { TableType } from '../db/db-types'
 import { TableIcon } from '../icon'

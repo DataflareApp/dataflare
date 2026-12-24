@@ -1,5 +1,5 @@
 import { monaco } from '../index'
-import { light, dark } from './color'
+import { dark, light } from './color'
 import './theme.css'
 
 const enum Theme {

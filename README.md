@@ -1,4 +1,3 @@
-
 # Dataflare
 
 Dataflare is a simple, easy-to-use database manager. It is easy to connect to your databases, manage Table, view Data, write SQL and run Query.

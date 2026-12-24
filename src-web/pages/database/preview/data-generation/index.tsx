@@ -1,5 +1,5 @@
 import { IconDice2 } from '@tabler/icons-react'
-import { Suspense, lazy, useState } from 'react'
+import { lazy, Suspense, useState } from 'react'
 import { useTranslation } from '../../../../i18n'
 import { Button } from '../../../../ui'
 import { Column } from '../../db/db-types'

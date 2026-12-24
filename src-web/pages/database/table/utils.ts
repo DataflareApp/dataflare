@@ -1,4 +1,4 @@
-import { writeClipboardText, Value, Query, QueryData, toSafeJsonValue, SafeJsonValue } from '../../../tauri'
+import { Query, QueryData, SafeJsonValue, toSafeJsonValue, Value, writeClipboardText } from '../../../tauri'
 import { writeFile } from '../../../utils/fs'
 import { db, DEFAULT, EditValue } from '../db/db'
 import { ColumnTransformRule, TransformRule } from '../hooks/use-column-transform'

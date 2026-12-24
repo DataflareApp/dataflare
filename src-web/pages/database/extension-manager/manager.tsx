@@ -6,17 +6,17 @@ import { useScrollUtils } from '../../../hooks/use-scroll'
 import { useSearch } from '../../../hooks/use-search'
 import { useTranslation } from '../../../i18n'
 import {
-    IconButton,
-    RefreshButton,
     DropdownMenu,
     DropdownMenuItem,
     DropdownMenuLabel,
     DropdownMenuSeparator,
-    SearchInput,
-    ScrollView,
+    ErrorMessage,
+    IconButton,
     Loading,
     Message,
-    ErrorMessage
+    RefreshButton,
+    ScrollView,
+    SearchInput
 } from '../../../ui'
 import { Extension, SetupExtension } from '../db/db-types'
 import { useReadonly, useSchemaOptions } from '../hooks/use-db'

@@ -1,14 +1,14 @@
 import {
-    IconKey,
+    IconArrowBackUp,
     IconArrowUpRight,
-    IconSquareRoundedLetterN,
-    IconSquareRoundedLetterU,
-    IconMinus,
     IconCirclePlus,
-    IconArrowBackUp
+    IconKey,
+    IconMinus,
+    IconSquareRoundedLetterN,
+    IconSquareRoundedLetterU
 } from '@tabler/icons-react'
 import { useTranslation } from '../../../i18n'
-import { IconButton, Button } from '../../../ui'
+import { Button, IconButton } from '../../../ui'
 
 type Click = {
     onClick: () => void

@@ -1,17 +1,17 @@
 import { IconDatabase } from '@tabler/icons-react'
-import { lazy, useState, Suspense, memo } from 'react'
+import { lazy, memo, Suspense, useState } from 'react'
 import useSWR from 'swr'
 import { useTranslation } from '../../../i18n'
 import { showBackupWindow, SqlDatabaseType } from '../../../tauri'
 import {
-    IconButton,
     DropdownMenu,
     DropdownMenuItem,
+    DropdownMenuLabel,
     DropdownMenuSeparator,
-    ScrollView,
+    IconButton,
     Loading,
     Message,
-    DropdownMenuLabel
+    ScrollView
 } from '../../../ui'
 import { db } from '../db/db'
 import { useConnectID, useDbStore, useIsKv } from '../hooks/use-store'

@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { t } from '../../i18n'
 import { Connection, readClipboardText } from '../../tauri'
-import { showMessageBox, Textarea, Popup, Button } from '../../ui'
+import { Button, Popup, showMessageBox, Textarea } from '../../ui'
 
 export default function ImportFromUrl({
     onClose,

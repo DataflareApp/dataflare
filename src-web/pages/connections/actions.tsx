@@ -2,12 +2,12 @@ import { IconDots } from '@tabler/icons-react'
 import { t } from '../../i18n'
 import { ClientData, Connection, showSettingsWindow } from '../../tauri'
 import {
-    IconButton,
-    showMessageBox,
     DropdownMenu,
     DropdownMenuItem,
     DropdownMenuLabel,
-    DropdownMenuSeparator
+    DropdownMenuSeparator,
+    IconButton,
+    showMessageBox
 } from '../../ui'
 import { readSelectedFile, writeFileToSelectPath } from '../../utils/fs'
 import { useCheckCreateConnection, useConnections } from './hooks'

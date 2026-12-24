@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import useSWR from 'swr'
-import { TableCheck, TableColumn, TableIndex, db } from '../db/db'
+import { db, TableCheck, TableColumn, TableIndex } from '../db/db'
 import { useDatabaseDataType } from '../hooks/use-db'
 import { useConnectedID } from '../hooks/use-store'
 import { useTables } from '../hooks/use-tables'

@@ -2,10 +2,10 @@ import { IconCode, IconDots, IconKey, IconX } from '@tabler/icons-react'
 import clsx from 'clsx'
 import { useElementStoreSize } from '../../../hooks/use-size'
 import { useTranslation } from '../../../i18n'
-import { IconButton, DropdownMenu, DropdownMenuItem, DropdownMenuSeparator, Textarea } from '../../../ui'
+import { DropdownMenu, DropdownMenuItem, DropdownMenuSeparator, IconButton, Textarea } from '../../../ui'
 import { formatBytesSize, formatTimestamp } from '../../../utils/format'
 import { readSelectedFile } from '../../../utils/fs'
-import { EditValue, Column, DEFAULT } from '../db/db'
+import { Column, DEFAULT, EditValue } from '../db/db'
 import { DefaultValueIcon, NotNullIcon } from '../icon'
 
 interface Props {

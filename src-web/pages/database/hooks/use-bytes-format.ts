@@ -1,5 +1,5 @@
 import { create } from 'zustand'
-import { REFRESH_BYTES_FORMAT, listen, emit } from '../../../tauri'
+import { emit, listen, REFRESH_BYTES_FORMAT } from '../../../tauri'
 
 export const enum BytesFormat {
     BytesSize = 'Bytes size',

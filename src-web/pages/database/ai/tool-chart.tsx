@@ -3,19 +3,19 @@ import { InferToolInput, InferToolOutput } from 'ai'
 import React, { Fragment, memo, useMemo, useState } from 'react'
 import { useInView } from 'react-intersection-observer'
 import {
+    Area,
+    Bar,
+    CartesianGrid,
+    Cell,
     ComposedChart as RechartComposedChart,
+    Legend,
+    Line,
+    Pie,
     PieChart as RechartPieChart,
     ResponsiveContainer,
-    Bar,
-    Line,
-    XAxis,
-    YAxis,
-    CartesianGrid,
     Tooltip,
-    Area,
-    Legend,
-    Pie,
-    Cell
+    XAxis,
+    YAxis
 } from 'recharts'
 import { useTranslation } from '../../../i18n'
 import {

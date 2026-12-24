@@ -1,21 +1,21 @@
 import { ReactNode, useMemo } from 'react'
 import {
+    Area,
+    Bar,
+    CartesianGrid,
+    Cell,
     ComposedChart as RechartComposedChart,
+    DefaultLegendContentProps,
+    Legend,
+    Line,
+    Pie,
     PieChart as RechartPieChart,
     ResponsiveContainer,
-    Bar,
-    Line,
-    XAxis,
-    YAxis,
-    CartesianGrid,
     Tooltip,
     TooltipContentProps,
     TooltipValueType,
-    Area,
-    Legend,
-    DefaultLegendContentProps,
-    Pie,
-    Cell
+    XAxis,
+    YAxis
 } from 'recharts'
 import { ComposedChartConfig, Layout, PieChartConfig, Query, QueryData, Value } from '../tauri'
 

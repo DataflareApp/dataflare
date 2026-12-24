@@ -1,4 +1,4 @@
-import { Root, Portal, Overlay, Content, Title, Close } from '@radix-ui/react-dialog'
+import { Close, Content, Overlay, Portal, Root, Title } from '@radix-ui/react-dialog'
 import { IconX } from '@tabler/icons-react'
 import { ReactNode } from 'react'
 import { useTranslation } from '../i18n'

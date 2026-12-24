@@ -1,6 +1,6 @@
 import { IconExclamationCircle, IconLoader2 } from '@tabler/icons-react'
 import { useTranslation } from '../../../i18n'
-import { Button, IconButton, ConnectionIcon, Popover } from '../../../ui'
+import { Button, ConnectionIcon, IconButton, Popover } from '../../../ui'
 import { useDbStore } from '../hooks/use-store'
 import { ConnectionInfo } from './connection-info'
 import { ManageDatabase } from './database'

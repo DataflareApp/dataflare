@@ -1,7 +1,7 @@
 import { IconDots, IconSelector } from '@tabler/icons-react'
 import { useShortcutMeta } from '../../../hooks/use-shortcut'
 import { useTranslation } from '../../../i18n'
-import { IconButton, IconRefresh, DropdownMenu, Select, SelectProps } from '../../../ui'
+import { DropdownMenu, IconButton, IconRefresh, Select, SelectProps } from '../../../ui'
 import { keyboardTitleChars, KeyModifier } from '../../../utils/keyboard-char'
 
 export interface ListMenuProps {

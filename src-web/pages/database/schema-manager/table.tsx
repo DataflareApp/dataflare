@@ -2,7 +2,7 @@ import { IconArrowUpRight, IconKey, IconSquareRoundedLetterI } from '@tabler/ico
 import { Handle, Position } from '@xyflow/react'
 import { Fragment } from 'react'
 import { useTranslation } from '../../../i18n'
-import { IconButton, HoverCard } from '../../../ui'
+import { HoverCard, IconButton } from '../../../ui'
 import { SchemaEntry } from '../db/db'
 import { TabType, useTabsStore } from '../hooks/use-store'
 import { DefaultValueIcon, NotNullIcon, TableIcon } from '../icon'

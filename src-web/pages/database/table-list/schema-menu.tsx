@@ -1,12 +1,12 @@
-import { lazy, useState, Suspense } from 'react'
+import { lazy, Suspense, useState } from 'react'
 import { useTranslation } from '../../../i18n'
 import {
     DropdownMenuItem,
     DropdownMenuSeparator,
     MessageAction,
+    SelectProps,
     showMessageBox,
-    showRenameDialog,
-    SelectProps
+    showRenameDialog
 } from '../../../ui'
 import { db } from '../db/db'
 import { useReadonly } from '../hooks/use-db'

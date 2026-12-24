@@ -3,39 +3,39 @@
 import {
     Database,
     DatabaseConfig,
-    Value,
-    Rows,
     InsertColumn,
     Query,
+    QueryData,
+    Rows,
     SqlDatabaseType,
-    QueryData
+    Value
 } from '../../../tauri'
 import { Entry } from '../hooks/use-store'
 import { Sort, SortType } from '../preview/sort'
 import { Completion, CompletionKind } from '../sql-editor'
 import {
-    Tables,
-    DeleteTableType,
     Column,
+    DatabaseStruct,
+    DbFeatures,
+    DbFunction,
+    DeleteTableType,
     EditValue,
-    InsertRowData,
+    Extension,
+    FilterData,
+    FilterType,
     ForeignKeys,
+    InsertRowData,
+    NewTableData,
     SchemaEntry,
     SchemaForeignKey,
     SchemaIndexs,
-    DatabaseStruct,
-    FilterType,
-    FilterData,
-    Trigger,
-    DbFunction,
-    NewTableData,
+    SetupExtension,
     TableColumn,
     TableForeignKeyAction,
     TableIndex,
-    Extension,
-    SetupExtension,
+    Tables,
     TableType,
-    DbFeatures
+    Trigger
 } from './db-types'
 import { Escape } from './escape'
 

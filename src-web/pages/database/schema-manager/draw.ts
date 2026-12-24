@@ -1,4 +1,4 @@
-import { Edge, getSmoothStepPath, Position, Node } from '@xyflow/react'
+import { Edge, getSmoothStepPath, Node, Position } from '@xyflow/react'
 import { t } from '../../../i18n'
 import { showMessageBox } from '../../../ui'
 import { writeFileToSelectPath } from '../../../utils/fs'

@@ -12,10 +12,10 @@ import { Footer } from './footer'
 import { useAgent, useChatInput, useChatMessagesLoad, useChats } from './hooks'
 import { Markdown } from './markdown'
 import {
-    AgentTransport,
     AgentMessage,
-    filterNonOutputMessages,
     AgentPart,
+    AgentTransport,
+    filterNonOutputMessages,
     handlePendingApproval
 } from './services'
 import { Thinking } from './thinking'

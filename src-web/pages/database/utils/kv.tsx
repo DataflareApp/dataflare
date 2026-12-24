@@ -1,4 +1,4 @@
-import { Key, GenericValue, GenericValueType, KvDatabaseType } from '../../../tauri'
+import { GenericValue, GenericValueType, Key, KvDatabaseType } from '../../../tauri'
 import { formatBytesSize } from '../../../utils/format'
 import { useDbStore } from '../hooks/use-store'
 

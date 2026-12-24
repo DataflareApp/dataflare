@@ -4,9 +4,9 @@ import { useRef, useState } from 'react'
 import useSWRMutation from 'swr/mutation'
 import icon from '../../assets/icon.png'
 import { useTranslation } from '../../i18n'
-import { Device, setLicenseActivated, emit, LICENSE_ACTIVATE_SUCCESS } from '../../tauri'
-import { Titlebar, Button, showMessageBox, BasicInput, ScrollView, Tooltip } from '../../ui'
-import { LicenseApi, License, LicenseStorage } from '../../utils/license'
+import { Device, emit, LICENSE_ACTIVATE_SUCCESS, setLicenseActivated } from '../../tauri'
+import { BasicInput, Button, ScrollView, showMessageBox, Titlebar, Tooltip } from '../../ui'
+import { License, LicenseApi, LicenseStorage } from '../../utils/license'
 import { LICENSE_MANAGER_URL, openURL, PRICING_URL } from '../../utils/opener'
 
 export const Activate = () => {

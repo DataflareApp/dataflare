@@ -1,7 +1,7 @@
 import { IconBug, IconKeyboard } from '@tabler/icons-react'
 import { useTranslation } from '../../../i18n'
 import { SettingsTab, showSettingsWindow } from '../../../tauri'
-import { DropdownMenuItem, DropdownMenu, DropdownMenuSeparator } from '../../../ui'
+import { DropdownMenu, DropdownMenuItem, DropdownMenuSeparator } from '../../../ui'
 import { BUG_FEEDBACK_URL, openURL } from '../../../utils/opener'
 
 export const FeedbackSetting = () => {

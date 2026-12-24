@@ -6,7 +6,7 @@ import { showMessageBox } from '../../../ui'
 import { db } from '../db/db'
 import { useReadonly } from '../hooks/use-db'
 import { useConnectedID, useConnectID, useConnection } from '../hooks/use-store'
-import { Completion, getValuesInRanges, EditorUtils, GetSqlType } from '../sql-editor'
+import { Completion, EditorUtils, GetSqlType, getValuesInRanges } from '../sql-editor'
 
 export const useQueryContent = (queryId: string) => {
     const { t } = useTranslation()

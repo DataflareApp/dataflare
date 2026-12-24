@@ -22,7 +22,7 @@ import {
     RedisResponseData,
     RedisResponseType
 } from '../../../tauri'
-import { IconButton, Popover, ScrollView, IconDownloadButton, IconCopyButton } from '../../../ui'
+import { IconButton, IconCopyButton, IconDownloadButton, Popover, ScrollView } from '../../../ui'
 import { writeFileToSelectPath } from '../../../utils/fs'
 import { useDownload } from '../hooks/use-kv'
 import { KeyEntry, TabType, useTabsStore } from '../hooks/use-store'

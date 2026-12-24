@@ -10,14 +10,14 @@ import { EditorFontOptions, GetSqlType, LanguageHighLight } from '.'
 import { t } from '../../../i18n'
 import {
     readClipboardText,
-    writeClipboardText,
     showContextMenu,
+    Sql,
     StatementPosition,
-    Sql
+    writeClipboardText
 } from '../../../tauri'
 import { readFileContent } from '../../../utils/fs'
 import { isMacOS } from '../../../utils/os'
-import { registerCompletionItemProvider, Completion } from './completion'
+import { Completion, registerCompletionItemProvider } from './completion'
 import { monaco } from './index'
 import { LANGUAGE_ID, setMonarchTokensProvider } from './language'
 import './theme'

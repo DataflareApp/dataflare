@@ -1,12 +1,12 @@
 import { IconArrowUpRight } from '@tabler/icons-react'
 import { useEffect, useMemo, useState } from 'react'
 import { useTranslation } from '../../../i18n'
-import { IconButton, Autocomplete, TextInput, Select } from '../../../ui'
-import { TableForeignKey, TableForeignKeyAction, db } from '../db/db'
+import { Autocomplete, IconButton, Select, TextInput } from '../../../ui'
+import { db, TableForeignKey, TableForeignKeyAction } from '../db/db'
 import { useSchemaOptions } from '../hooks/use-db'
 import { useTables } from '../hooks/use-tables'
 import { useTableColumns } from './hooks'
-import { Popover, Label } from './popover'
+import { Label, Popover } from './popover'
 
 const FOREIGN_KEY_ACTIONS_OPTIONS = [
     TableForeignKeyAction.NoAction,

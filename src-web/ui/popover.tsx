@@ -1,4 +1,4 @@
-import { Root, Trigger, Content, Portal, Anchor, PopoverContentProps } from '@radix-ui/react-popover'
+import { Anchor, Content, PopoverContentProps, Portal, Root, Trigger } from '@radix-ui/react-popover'
 import cn from 'clsx'
 import { ReactNode } from 'react'
 

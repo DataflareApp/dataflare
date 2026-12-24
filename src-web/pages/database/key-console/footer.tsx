@@ -1,24 +1,23 @@
-import { IconLoader2, IconSelector, IconSend } from '@tabler/icons-react'
-import { IconFolder } from '@tabler/icons-react'
+import { IconFolder, IconLoader2, IconSelector, IconSend } from '@tabler/icons-react'
 import { open } from '@tauri-apps/plugin-dialog'
 import { FormEvent, useState } from 'react'
 import { useShortcutMeta } from '../../../hooks/use-shortcut'
 import { useTranslation } from '../../../i18n'
 import { Database, NameSpace } from '../../../tauri'
 import {
-    IconButton,
-    ScrollView,
     DropdownMenu,
     DropdownMenuItem,
     DropdownMenuLabel,
-    dropdownMenuSize
+    dropdownMenuSize,
+    IconButton,
+    ScrollView
 } from '../../../ui'
 import { keyboardTitleChars, KeyModifier } from '../../../utils/keyboard-char'
 import { useReadonly } from '../hooks/use-db'
 import { useNamespaces, useNameSpaceTitle } from '../hooks/use-kv'
 import { InputRef } from './console'
 import { Guide } from './guide'
-import { nextID, useInput, historys, Task, useTasks, CommandStatus } from './utils'
+import { CommandStatus, historys, nextID, Task, useInput, useTasks } from './utils'
 
 type Props = Pick<ReturnType<typeof useTasks>, 'pushTask' | 'updateTask' | 'resetTasks'> & {
     inputRef: InputRef

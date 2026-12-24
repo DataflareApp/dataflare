@@ -5,7 +5,7 @@ import { useFuzzySearch } from '../../../hooks/use-fuzzy-search'
 import { useSearch } from '../../../hooks/use-search'
 import { useTranslation } from '../../../i18n'
 import { ProviderConfig, ProviderModelConfig } from '../../../tauri'
-import { IconButton, Popover, ScrollView, SearchInput, TextInput, Switch, IconRefresh } from '../../../ui'
+import { IconButton, IconRefresh, Popover, ScrollView, SearchInput, Switch, TextInput } from '../../../ui'
 import { fetchModels } from './api'
 
 const useProviderModelsList = (allowLoad: boolean, config: ProviderConfig) => {

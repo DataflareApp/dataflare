@@ -1,18 +1,18 @@
 import useSWR from 'swr'
 import { useTranslation } from '../../../i18n'
 import { Device } from '../../../tauri'
-import { SuggestionInput, Select, Slider } from '../../../ui'
+import { Select, Slider, SuggestionInput } from '../../../ui'
 import {
+    DEFAULT_FONT_FAMILY,
     MAX_FONT_SIZE,
     MAX_LINE_HEIGHT,
     MIN_FONT_SIZE,
     MIN_LINE_HEIGHT,
-    DEFAULT_FONT_FAMILY,
-    useEditorFontOptions,
     setFontFamily,
     setFontSize,
     setLineHeight,
-    setWordWrap
+    setWordWrap,
+    useEditorFontOptions
 } from '../../database/hooks/use-sql-editor-options'
 import type { EditorFontOptions } from '../../database/sql-editor'
 import { SettingsGroup, SettingsItem } from '../item'

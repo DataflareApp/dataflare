@@ -1,14 +1,12 @@
-import { IconDownload, IconLoader2, IconSql } from '@tabler/icons-react'
-import { IconCopy, IconCheck } from '@tabler/icons-react'
+import { IconCheck, IconCopy, IconDownload, IconLoader2, IconSql } from '@tabler/icons-react'
 import cn from 'clsx'
-import { Ref, forwardRef, ButtonHTMLAttributes, ReactNode } from 'react'
-import { useState } from 'react'
+import { ButtonHTMLAttributes, forwardRef, ReactNode, Ref, useState } from 'react'
 import { useAlertMessage } from '../hooks/use-alert'
 import { useShortcutMeta } from '../hooks/use-shortcut'
 import { useSuccess } from '../hooks/use-success'
 import { useTranslation } from '../i18n'
 import { writeClipboardText } from '../tauri'
-import { KeyModifier, keyboardTitleChars } from '../utils/keyboard-char'
+import { keyboardTitleChars, KeyModifier } from '../utils/keyboard-char'
 import { Tooltip } from './tooltip'
 
 interface ButtonProps {

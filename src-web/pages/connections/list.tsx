@@ -6,16 +6,16 @@ import { t, tf } from '../../i18n/index'
 import {
     ClientData,
     Connection,
-    writeClipboardText,
-    showContextMenu,
-    newDatabaseWindow,
-    setConnectionsSearch,
     getConnectionsSearch,
     listen,
+    newDatabaseWindow,
     REFRESH_CONNECTIONS,
-    showBackupWindow
+    setConnectionsSearch,
+    showBackupWindow,
+    showContextMenu,
+    writeClipboardText
 } from '../../tauri'
-import { ConnectionIcon, SearchInput, showMessageBox, ScrollView, Message } from '../../ui'
+import { ConnectionIcon, Message, ScrollView, SearchInput, showMessageBox } from '../../ui'
 import { isMacOS } from '../../utils/os'
 import { useCheckCreateConnection, useConnections } from './hooks'
 

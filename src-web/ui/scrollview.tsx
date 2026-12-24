@@ -1,6 +1,6 @@
-import { Root, Viewport, Scrollbar, Thumb, Corner } from '@radix-ui/react-scroll-area'
+import { Corner, Root, Scrollbar, Thumb, Viewport } from '@radix-ui/react-scroll-area'
 import clsx from 'clsx'
-import React, { HTMLAttributes, Ref, forwardRef } from 'react'
+import React, { forwardRef, HTMLAttributes, Ref } from 'react'
 
 export type ScrollViewProps = HTMLAttributes<HTMLDivElement> & {
     border?: boolean

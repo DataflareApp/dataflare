@@ -3,7 +3,7 @@ import { open } from '@tauri-apps/plugin-dialog'
 import clsx from 'clsx'
 import { ReactNode } from 'react'
 import { t } from '../../i18n'
-import { Select, Textarea, TextInput, PasswordInput, IconButton } from '../../ui'
+import { IconButton, PasswordInput, Select, Textarea, TextInput } from '../../ui'
 
 const Label = ({ name, className }: { name: string; className?: string }) => {
     return (

@@ -1,5 +1,5 @@
 import clsx from 'clsx'
-import React, { useEffect, useLayoutEffect, useInsertionEffect, useRef } from 'react'
+import React, { useEffect, useInsertionEffect, useLayoutEffect, useRef } from 'react'
 import { EditorFontOptions, LanguageHighLight } from '.'
 import { ScrollView } from '../../../ui'
 import { monaco } from './index'

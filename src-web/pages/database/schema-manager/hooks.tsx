@@ -1,4 +1,4 @@
-import { applyNodeChanges, Node, Edge } from '@xyflow/react'
+import { applyNodeChanges, Edge, Node } from '@xyflow/react'
 import { useCallback, useMemo } from 'react'
 import useSWR from 'swr'
 import { db, SchemaEntry } from '../db/db'

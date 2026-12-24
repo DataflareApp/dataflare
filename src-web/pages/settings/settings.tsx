@@ -9,7 +9,7 @@ import {
 } from '@tabler/icons-react'
 import { useEffect, useMemo, useState } from 'react'
 import { useTranslation } from '../../i18n'
-import { SettingsTab, SWITCH_SETTINGS_TAB, listen } from '../../tauri'
+import { listen, SettingsTab, SWITCH_SETTINGS_TAB } from '../../tauri'
 import { Titlebar } from '../../ui'
 import { AgentSettings } from './agent'
 import { EditorSettings } from './editor'

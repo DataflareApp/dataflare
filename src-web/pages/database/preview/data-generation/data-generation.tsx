@@ -8,22 +8,22 @@ import { useTranslation } from '../../../../i18n'
 import { InsertColumn, InsertValueType } from '../../../../tauri'
 import {
     Button,
-    IconButton,
-    ViewSqlButton,
     DropdownMenu,
     DropdownMenuItem,
     DropdownMenuSeparator,
-    SuggestionInput,
-    TextInput,
-    Textarea,
-    showMessageBox,
+    dropdownMenuSize,
+    IconButton,
+    IconDownloadButton,
     Popover,
+    popoverSize,
     Popup,
     ScrollView,
     Select,
-    IconDownloadButton,
-    popoverSize,
-    dropdownMenuSize
+    showMessageBox,
+    SuggestionInput,
+    Textarea,
+    TextInput,
+    ViewSqlButton
 } from '../../../../ui'
 import { db } from '../../db/db'
 import { Column } from '../../db/db-types'
@@ -33,17 +33,17 @@ import { DefaultValueIcon, NotNullIcon } from '../../icon'
 import { SqlPreview } from '../../sql-preview'
 import { RawSqlButton } from '../cell-input'
 import {
+    ALL_VALUES,
+    checkCountNumber,
+    checkMinMax,
+    CONTAIN_IP_OPTIONS,
+    converInsertColumns,
     InputNumberOptions,
     NumberType,
     TempInsertColumn,
     TempInsertValue,
-    checkMinMax,
-    converInsertColumns,
-    ALL_VALUES,
-    valueName,
     UNIX_TIMESTAMP_OPTIONS,
-    CONTAIN_IP_OPTIONS,
-    checkCountNumber
+    valueName
 } from './utils'
 
 interface PopupProps {

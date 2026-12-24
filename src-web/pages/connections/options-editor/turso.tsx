@@ -1,13 +1,13 @@
 import { t } from '../../../i18n'
 import {
+    ALL_TURSO_CIPHERS,
     TursoConfig,
+    TursoDatabaseType,
     TursoEncryptionCipher,
     TursoEncryptionConfig,
-    TursoDatabaseType,
     TursoLibSQLDatabase,
     TursoRemoteDatabase,
-    TursoTursoDatabase,
-    ALL_TURSO_CIPHERS
+    TursoTursoDatabase
 } from '../../../tauri'
 import { Select } from '../../../ui'
 import { ConnectionEditorOptions } from '../connections'

@@ -1,5 +1,5 @@
 import { useTranslation } from '../../../i18n'
-import { IconButton, Checkbox, Textarea } from '../../../ui'
+import { Checkbox, IconButton, Textarea } from '../../../ui'
 import type { TableIndexOption } from '../db/db'
 import { Label, Popover } from './popover'
 

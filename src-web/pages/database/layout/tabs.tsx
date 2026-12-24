@@ -1,10 +1,10 @@
-import { IconX, IconTableOptions } from '@tabler/icons-react'
+import { IconTableOptions, IconX } from '@tabler/icons-react'
 import { Reorder } from 'framer-motion'
 import { useEffect } from 'react'
 import { useTranslation } from '../../../i18n'
 import { showContextMenu } from '../../../tauri'
 import { IconButton, Tooltip } from '../../../ui'
-import { KeyModifier, keyboardTitleChars } from '../../../utils/keyboard-char'
+import { keyboardTitleChars, KeyModifier } from '../../../utils/keyboard-char'
 import { TabData, TabType, useTabsStore } from '../hooks/use-store'
 import {
     DashboardIcon,

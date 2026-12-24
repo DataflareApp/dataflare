@@ -1,5 +1,5 @@
 import { readdirSync } from 'fs'
-import { resolve, basename } from 'path'
+import { basename, resolve } from 'path'
 import react from '@vitejs/plugin-react'
 import autoprefixer from 'autoprefixer'
 import tailwindcss from 'tailwindcss'

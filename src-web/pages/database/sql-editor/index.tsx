@@ -1,6 +1,6 @@
 import * as monaco from 'monaco-editor/esm/vs/editor/editor.api'
 import { SqlDatabaseType } from '../../../tauri'
-import type { EditorUtils, EditorProps } from './editor'
+import type { EditorProps, EditorUtils } from './editor'
 import type { SqlPreviewProps } from './preview'
 
 export { monaco }

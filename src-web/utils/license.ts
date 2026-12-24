@@ -1,5 +1,5 @@
 import { fetch as tauriFetch } from '@tauri-apps/plugin-http'
-import { getPassword, setPassword, deletePassword } from '../tauri'
+import { deletePassword, getPassword, setPassword } from '../tauri'
 
 export interface License {
     key: string

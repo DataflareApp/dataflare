@@ -1,17 +1,17 @@
 import { Reorder } from 'framer-motion'
-import { useState, memo } from 'react'
+import { memo, useState } from 'react'
 import useSWRMutation from 'swr/mutation'
 import { useScrollUtils } from '../../../hooks/use-scroll'
 import { useTranslation } from '../../../i18n'
 import {
     Button,
-    ViewSqlButton,
-    TextInput,
-    showMessageBox,
     Popover,
+    popoverSize,
     ScrollView,
     Select,
-    popoverSize
+    showMessageBox,
+    TextInput,
+    ViewSqlButton
 } from '../../../ui'
 import { db, NewTableData, TableType } from '../db/db'
 import { useReadonly, useSchemaOptions } from '../hooks/use-db'

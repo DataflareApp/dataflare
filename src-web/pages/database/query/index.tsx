@@ -2,20 +2,20 @@ import { memo, useRef, useState } from 'react'
 import { useEffectEvent } from '../../../hooks/use-effect-event'
 import { useTranslation } from '../../../i18n'
 import { Sql, SqlConnection } from '../../../tauri'
-import { showMessageBox, Direction, Pin, SplitView, Persistent, Loading } from '../../../ui'
+import { Direction, Loading, Persistent, Pin, showMessageBox, SplitView } from '../../../ui'
 import { useLanguageHighLight } from '../hooks/use-db'
 import { useEditorFontOptions } from '../hooks/use-sql-editor-options'
 import { useConnection } from '../hooks/use-store'
 import { useRefreshTables } from '../hooks/use-tables'
-import { SQLEditor, EditorUtils, GetSqlType } from '../sql-editor'
+import { EditorUtils, GetSqlType, SQLEditor } from '../sql-editor'
 import { FormatActions } from './format'
 import { QueryHistory } from './history'
 import {
+    getTaskStatements,
     useEditorCompletions,
-    useQueryTasks,
     useQueryContent,
-    useStatementsPosition,
-    getTaskStatements
+    useQueryTasks,
+    useStatementsPosition
 } from './hooks'
 import { Result } from './result'
 import { RunActions } from './run'

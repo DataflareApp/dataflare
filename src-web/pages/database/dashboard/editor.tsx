@@ -1,7 +1,6 @@
 import { IconArrowLeft, IconArrowRight, IconMinus, IconPlus } from '@tabler/icons-react'
 import { clsx } from 'clsx'
-import React, { ReactNode, useMemo } from 'react'
-import { Fragment } from 'react'
+import React, { Fragment, ReactNode, useMemo } from 'react'
 import useSWRMutation from 'swr/mutation'
 import { t, useTranslation } from '../../../i18n'
 import {
@@ -9,39 +8,39 @@ import {
     AreaItem,
     Axis,
     BarItem,
+    ComposedChartConfig,
     Layout,
     LineItem,
     LineType,
     MetricConfig,
-    ComposedChartConfig,
     PieChartConfig,
     ProgressConfig,
-    WidgetConfig,
-    WidgetType,
     Query,
-    Value
+    Value,
+    WidgetConfig,
+    WidgetType
 } from '../../../tauri'
 import {
     Button,
-    IconButton,
-    IconRefresh,
-    SelectButton,
     ColorSelect,
-    randomColor,
+    Direction,
     DropdownMenu,
     DropdownMenuItem,
-    TextInput,
-    showMessageBox,
+    IconButton,
+    IconRefresh,
+    Message,
+    Persistent,
+    Pin,
+    randomColor,
     ScrollView,
     Select,
+    SelectButton,
     SelectProps,
+    showMessageBox,
     Slider,
     SplitView,
-    Direction,
-    Pin,
-    Persistent,
-    Message,
-    Switch
+    Switch,
+    TextInput
 } from '../../../ui'
 import { db } from '../db/db'
 import { useLanguageHighLight } from '../hooks/use-db'

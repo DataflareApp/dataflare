@@ -11,11 +11,11 @@ import {
     UnlistenFn,
     z
 } from '../../tauri'
-import { ScrollView, Button, Textarea, IconButton } from '../../ui'
+import { Button, IconButton, ScrollView, Textarea } from '../../ui'
 import { formatBytesSize } from '../../utils/format'
 import { Log, Logs, useLogs } from './logs'
 import { Options } from './options'
-import { useCommandPreview, out } from './utils'
+import { out, useCommandPreview } from './utils'
 
 interface Props {
     conn: Connection

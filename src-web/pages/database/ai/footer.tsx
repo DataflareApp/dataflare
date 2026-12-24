@@ -13,7 +13,7 @@ import {
     ScrollView
 } from '../../../ui'
 import { DEFAULT_AGENTS } from './default-agents'
-import { useAgents, useProviders, useProviderModel, useCurrentAgent } from './hooks'
+import { useAgents, useCurrentAgent, useProviderModel, useProviders } from './hooks'
 
 interface Props {
     loading: boolean

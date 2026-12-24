@@ -1,4 +1,4 @@
-import { Root, Portal, Content, Title } from '@radix-ui/react-dialog'
+import { Content, Portal, Root, Title } from '@radix-ui/react-dialog'
 import { VisuallyHidden } from '@radix-ui/react-visually-hidden'
 import { FormEvent, KeyboardEvent, useState } from 'react'
 import { useSearch } from '../../../hooks/use-search'

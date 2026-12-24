@@ -1,5 +1,5 @@
 import { memo } from 'react'
-import { ViewSqlButton, Popover, popoverSize } from '../../../ui'
+import { Popover, popoverSize, ViewSqlButton } from '../../../ui'
 import { SqlPreview } from '../sql-preview'
 
 interface Props {

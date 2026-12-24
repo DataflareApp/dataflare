@@ -3,3 +3,29 @@ linker = "isolated"
 
 [run]
 bun = true
+
+[fmt]
+flavor = "oxfmt"
+printWidth = 110
+tabWidth = 4
+useTabs = false
+semi = false
+singleQuote = true
+quoteProps = "preserve"
+trailingComma = "none"
+jsxSingleQuote = true
+ignorePatterns = ["*.toml"]
+
+[fmt.sortImports]
+newlinesBetween = false
+
+[fmt.sortTailwindcss]
+config = "./tailwind.config.js"
+functions = ["clsx", "cn"]
+preserveWhitespace = false
+
+[[fmt.overrides]]
+files = ["*.yml", "*.yaml"]
+
+[fmt.overrides.options]
+tabWidth = 2

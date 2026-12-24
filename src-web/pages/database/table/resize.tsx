@@ -1,4 +1,4 @@
-import { forwardRef, Children, ReactNode, Ref, useRef } from 'react'
+import { Children, forwardRef, ReactNode, Ref, useRef } from 'react'
 import { SPLIT_DRAGGING_CLASS } from '../../../ui/split'
 
 export interface ResizeViewProps {

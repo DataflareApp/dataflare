@@ -1,5 +1,5 @@
 import { create } from 'zustand'
-import { REFRESH_EDITOR_FONT_OPTIONS, listen, emit } from '../../../tauri'
+import { emit, listen, REFRESH_EDITOR_FONT_OPTIONS } from '../../../tauri'
 import { parseIntNumber } from '../../../utils/number'
 import type { EditorFontOptions } from '../sql-editor'
 
