@@ -1,3 +1,14 @@
+## v3.2.7
+
+**Published:** `2026-12-24T19:00:00Z`
+
+**Changes**
+
+- Upgrade `SQLite` to v3.55.0
+- Upgrade `SQLCipher` to v4.21.0
+- Upgrade `DuckDB` to v2.0.1 (no longer bundles the `ICU` extension; it is auto-loaded on demand)
+- Migrate frontend tooling to `Bun` v1.5.0
+
 ## v3.2.6
 
 **Published:** `2026-10-31T12:00:00Z`
