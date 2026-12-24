@@ -4,8 +4,8 @@
     "version": "3.2.6",
     "identifier": "app.dataflare.desktop",
     "build": {
-        "beforeDevCommand": "pnpm dev:web",
-        "beforeBuildCommand": "pnpm build:web",
+        "beforeDevCommand": "bun run dev:web",
+        "beforeBuildCommand": "bun run build:web",
         "devUrl": "http://localhost:5173",
         "frontendDist": "./dist/"
     },

@@ -9,7 +9,7 @@ use std::ffi::c_void;
 
 // NOTE:
 // Do not update manually
-// Use `node ./src-dylib/driver-update.mjs` update the sha256 values.
+// Use `bun ./src-dylib/driver-update.mjs` update the sha256 values.
 
 const DUCKDB_DRIVER_VERSION: &str = "20261031";
 #[cfg(all(target_os = "macos", target_arch = "aarch64"))]

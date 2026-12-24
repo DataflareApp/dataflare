@@ -9,7 +9,7 @@ use std::{ffi::c_void, sync::Mutex, time::Instant};
 
 // NOTE:
 // Do not update manually
-// Use `node ./src-dylib/driver-update.mjs` update the sha256 values.
+// Use `bun ./src-dylib/driver-update.mjs` update the sha256 values.
 
 const TURSO_DRIVER_VERSION: &str = "20260930";
 #[cfg(all(target_os = "macos", target_arch = "aarch64"))]
