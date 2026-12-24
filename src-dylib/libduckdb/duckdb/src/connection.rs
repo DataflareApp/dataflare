@@ -149,8 +149,8 @@ mod tests {
         assert_eq!(
             query.rows,
             vec![vec![
-                Value::Text("v2.0.0".into()),
-                Value::Text("d54cbbe3df".into()),
+                Value::Text("v2.0.1".into()),
+                Value::Text("8d78114e90".into()),
             ]]
         );
     }
