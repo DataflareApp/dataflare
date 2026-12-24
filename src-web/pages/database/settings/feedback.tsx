@@ -1,8 +1,8 @@
-import { IconBrandX, IconBug, IconKeyboard } from '@tabler/icons-react'
+import { IconBug, IconKeyboard } from '@tabler/icons-react'
 import { useTranslation } from '../../../i18n'
 import { SettingsTab, showSettingsWindow } from '../../../tauri'
 import { DropdownMenuItem, DropdownMenu, DropdownMenuSeparator } from '../../../ui'
-import { BUG_FEEDBACK_URL, FOLLOW_URL, openURL } from '../../../utils/opener'
+import { BUG_FEEDBACK_URL, openURL } from '../../../utils/opener'
 
 export const FeedbackSetting = () => {
     const { t } = useTranslation()
@@ -19,10 +19,6 @@ export const FeedbackSetting = () => {
             <DropdownMenuItem onClick={() => openURL(BUG_FEEDBACK_URL)}>
                 <IconBug size={16} className='mr-2' stroke={1.6} />
                 {t('bugAndFeature')}
-            </DropdownMenuItem>
-            <DropdownMenuItem onClick={() => openURL(FOLLOW_URL)}>
-                <IconBrandX size={16} className='mr-2' stroke={1.6} />
-                {t('followDataflare')}
             </DropdownMenuItem>
             <DropdownMenuSeparator />
             <DropdownMenuItem onClick={() => showSettingsWindow(SettingsTab.KeyboardShortcuts)}>

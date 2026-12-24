@@ -1,10 +1,9 @@
-import { IconBrandGithub, IconBrandX, IconBug, IconKey, IconSpy, IconTelescope } from '@tabler/icons-react'
+import { IconBrandGithub, IconBug, IconKey, IconSpy, IconTelescope } from '@tabler/icons-react'
 import { getVersion } from '@tauri-apps/api/app'
 import { ReactNode, useEffect, useState } from 'react'
 import { useTranslation } from '../../../i18n'
 import {
     BUG_FEEDBACK_URL,
-    FOLLOW_URL,
     GITHUB_REPOSITORY_URL,
     LICENSE_MANAGER_URL,
     openURL,
@@ -44,11 +43,6 @@ export const Footer = () => {
                     name='GitHub'
                     link={GITHUB_REPOSITORY_URL}
                     icon={<IconBrandGithub size={16} stroke={1.6} />}
-                />
-                <Item
-                    name={t('followDataflare')}
-                    link={FOLLOW_URL}
-                    icon={<IconBrandX size={16} stroke={1.6} />}
                 />
                 <Item
                     name={t('privacyPolicy')}

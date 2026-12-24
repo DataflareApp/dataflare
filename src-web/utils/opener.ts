@@ -6,7 +6,6 @@ export const PORTABLE_UPDATE_URL = 'https://dataflare.app/download?portable-upda
 export const BUG_FEEDBACK_URL = 'https://github.com/DataflareApp/dataflare/issues'
 export const GITHUB_REPOSITORY_URL = 'https://github.com/DataflareApp/dataflare'
 export const LICENSE_MANAGER_URL = 'https://dataflare.app/license-manager'
-export const FOLLOW_URL = 'https://x.com/DataflareApp'
 export const PRIVACY_POLICY_URL = 'https://dataflare.app/privacy'
 export const PRICING_URL = 'https://dataflare.app/#pricing'
 export const WEBSITE_URL = 'https://dataflare.app'

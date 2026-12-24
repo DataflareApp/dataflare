@@ -32,14 +32,6 @@ export const translationText = {
         [Language.ja]: 'プライバシーポリシー',
         [Language.th]: 'นโยบายความเป็นส่วนตัว'
     },
-    followDataflare: {
-        [Language.en]: 'Follow Dataflare',
-        [Language.de]: 'Folge Dataflare',
-        [Language.frFR]: 'Suivre Dataflare',
-        [Language.zhCN]: '关注 Dataflare',
-        [Language.ja]: 'Dataflareをフォローする',
-        [Language.th]: 'ติดตาม Dataflare'
-    },
     whatsnew: {
         [Language.en]: `What's new?`,
         [Language.de]: 'Was ist neu?',
