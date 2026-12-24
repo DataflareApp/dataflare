@@ -13,13 +13,13 @@ jobs:
       matrix:
         job:
           - name: macOS-x86_64
-            os: self-hosted
+            os: macos-26
             target: x86_64-apple-darwin
             bundle: release/darwin/x86_64
             arch: x64
 
           - name: macOS-aarch64
-            os: self-hosted
+            os: macos-26
             target: aarch64-apple-darwin
             bundle: release/darwin/aarch64
             arch: aarch64
